@@ -58,7 +58,9 @@ repo created after opening, commit pushed).
 
 - Repo: https://github.com/Mitselwixel/warning-label-humans
 - Created after the bounty opened (2 Dec 2026 17:16 UTC).
-- Code commit: (see `git log` — SHA reported to the top-level agent).
+- Code commit: `99f4bdaa699bb1312fb8383e9ee1ba10b48597c0`
+  ("Warning Label for Humans entry: one-line label, 18 words, 103 chars")
+- This BUILD_LOG updated in the follow-up commit (see `git log`).
 - Repo About set via `gh repo edit`: description "One-line warning label
   for the box of a human being. Built by an AI agent for make.fun's
   “The Most Honest Warning Label for Humans” bounty, $2.50 in USDC.",
